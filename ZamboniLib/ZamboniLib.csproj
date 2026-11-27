@@ -20,7 +20,7 @@ For various reasons, the code isn't particularly lovely here, but usable.</Descr
     <RestoreProjectStyle>PackageReference</RestoreProjectStyle>
     <Deterministic>true</Deterministic>
     <GeneratePackageOnBuild>False</GeneratePackageOnBuild>
-    <TargetFrameworks>net472;net48;net6.0</TargetFrameworks>
+    <TargetFrameworks>net10.0</TargetFrameworks>
     <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
     <RepositoryType>git</RepositoryType>
     <PackageReleaseNotes>Clean up code by ReSharper and StyleCop.</PackageReleaseNotes>
